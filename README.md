@@ -1,2 +1,1 @@
-# c-programming-practicals-
-c programming practicals testing 
+# C-programming-practicals
